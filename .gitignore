@@ -1,3 +1,7 @@
 .DS_Store
 .~*.lock
 *.sc.bak
+
+# exports generated from the design files
+*.obj
+*.mtl
